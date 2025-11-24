@@ -5,8 +5,8 @@ const filmes = {
     { nome: '10 Coisas que Eu Odeio em Você', imagem: 'imagens/10 Coisas que Eu Odeio em Você.jpg', classificacao: '10', ano: 0, duracao: '0', sinopse: 'Sinopse do Filme 1', trailer: 'linkfilme1' },
     { nome: 'Diário de uma Paixão', imagem: 'imagens/Diário de uma Paixão.jpg', classificacao: '10', ano: 0, duracao: '0', sinopse: 'Sinopse do Filme 2', trailer: 'linkfilme2' },
     { nome: 'Questão de Tempo', imagem: 'imagens/Questão de Tempo.jpg', classificacao: '12', ano: 0, duracao: '0', sinopse: 'Sinopse do Filme 3', trailer: 'linkfilme3' },
-    { nome: 'Como Perder um Homem em 10 Dias.jpg', imagem: 'imagens/Como Perder um Homem em 10 Dias', classificacao: '14', ano: 0, duracao: '0', sinopse: 'Sinopse do Filme 4', trailer: 'linkfilme4' },
-    { nome: 'Orgulho e Preconceito.jpg', imagem: 'imagens/Orgulho e Preconceito', classificacao: '16', ano: 0, duracao: '0', sinopse: 'Sinopse do Filme 5', trailer: 'linkfilme5' }
+    { nome: 'Como Perder um Homem em 10 Dias.jpg', imagem: 'imagens/Como Perder um Homem em 10 Dias.jpg', classificacao: '14', ano: 0, duracao: '0', sinopse: 'Sinopse do Filme 4', trailer: 'linkfilme4' },
+    { nome: 'Orgulho e Preconceito.jpg', imagem: 'imagens/Orgulho e Preconceito.jpg', classificacao: '16', ano: 0, duracao: '0', sinopse: 'Sinopse do Filme 5', trailer: 'linkfilme5' }
   ],
   Animação: [
     { nome: 'Filme 6', imagem: 'imagem6.jpg', classificacao: 'Livre', ano: 0, duracao: '0', sinopse: 'Sinopse do Filme 6', trailer: 'linkfilme6' },
