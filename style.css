@@ -51,10 +51,12 @@ nav button {
 }
 
 .filme img {
-  max-width: 100%;
-  height: auto;
-  display: block;
-  margin: 10px 0;
+    width: 180px;       /* largura das imagens */
+    height: 260px;      /* altura das imagens */
+    object-fit: cover;  /* mantém a proporção sem distorcer */
+    border-radius: 8px; /* deixa as bordas bonitinhas */
+    display: block;
+    margin-bottom: 10px;
 }
 
 .filme iframe {
